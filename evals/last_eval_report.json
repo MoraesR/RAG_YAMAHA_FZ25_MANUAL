@@ -1,0 +1,466 @@
+{
+  "dataset_size": 25,
+  "in_scope_size": 20,
+  "oos_size": 5,
+  "top_k": 5,
+  "retrieval": {
+    "vector": {
+      "recall@5": 1.0,
+      "mrr": 0.975,
+      "hits": 20,
+      "total": 20,
+      "misses": []
+    },
+    "bm25": {
+      "recall@5": 1.0,
+      "mrr": 0.8,
+      "hits": 20,
+      "total": 20,
+      "misses": []
+    },
+    "hybrid": {
+      "recall@5": 1.0,
+      "mrr": 0.975,
+      "hits": 20,
+      "total": 20,
+      "misses": []
+    }
+  },
+  "generation": {
+    "model": "gemini-3.5-flash-lite",
+    "in_scope_total": 20,
+    "citation_presence_rate": 0.95,
+    "citation_grounding_accuracy": 0.95,
+    "oos_total": 5,
+    "refusal_rate": 1.0,
+    "avg_latency_s": 1.76,
+    "max_latency_s": 3.63,
+    "details": [
+      {
+        "id": "q01_pneus",
+        "expected_refusal": false,
+        "passed": false,
+        "is_refusal": true,
+        "cited_pages": [],
+        "retrieved_pages": [
+          3,
+          5,
+          67,
+          69
+        ],
+        "latency_s": 1.14
+      },
+      {
+        "id": "q02_oleo_motor",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          56,
+          61,
+          62,
+          63,
+          64
+        ],
+        "retrieved_pages": [
+          56,
+          61,
+          62,
+          63,
+          64
+        ],
+        "latency_s": 3.63
+      },
+      {
+        "id": "q03_folga_corrente",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          74,
+          75
+        ],
+        "retrieved_pages": [
+          54,
+          74,
+          75
+        ],
+        "latency_s": 2.26
+      },
+      {
+        "id": "q04_lubrificacao_corrente",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          75,
+          76
+        ],
+        "retrieved_pages": [
+          43,
+          74,
+          75,
+          76
+        ],
+        "latency_s": 1.7
+      },
+      {
+        "id": "q05_luz_abs",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          21,
+          22,
+          31,
+          46
+        ],
+        "retrieved_pages": [
+          21,
+          22,
+          31,
+          46,
+          83
+        ],
+        "latency_s": 1.59
+      },
+      {
+        "id": "q06_sistema_abs",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          30,
+          31
+        ],
+        "retrieved_pages": [
+          3,
+          5,
+          21,
+          30,
+          31
+        ],
+        "latency_s": 1.9
+      },
+      {
+        "id": "q07_combustivel",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          33,
+          92
+        ],
+        "retrieved_pages": [
+          3,
+          5,
+          33,
+          92
+        ],
+        "latency_s": 1.8
+      },
+      {
+        "id": "q08_amaciamento",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          45,
+          46
+        ],
+        "retrieved_pages": [
+          45,
+          46,
+          90,
+          99
+        ],
+        "latency_s": 2.3
+      },
+      {
+        "id": "q09_vela_ignicao",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          60,
+          61
+        ],
+        "retrieved_pages": [
+          52,
+          60,
+          61,
+          91
+        ],
+        "latency_s": 1.85
+      },
+      {
+        "id": "q10_filtro_ar",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          64,
+          65,
+          66
+        ],
+        "retrieved_pages": [
+          53,
+          64,
+          65,
+          66
+        ],
+        "latency_s": 2.09
+      },
+      {
+        "id": "q11_embreagem",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          70
+        ],
+        "retrieved_pages": [
+          42,
+          70,
+          74,
+          77
+        ],
+        "latency_s": 1.87
+      },
+      {
+        "id": "q12_pastilhas_freio",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          71,
+          72
+        ],
+        "retrieved_pages": [
+          42,
+          53,
+          71,
+          72,
+          73
+        ],
+        "latency_s": 1.6
+      },
+      {
+        "id": "q13_fluido_freio",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          72,
+          73
+        ],
+        "retrieved_pages": [
+          42,
+          53,
+          72,
+          73,
+          74
+        ],
+        "latency_s": 1.76
+      },
+      {
+        "id": "q14_bateria",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          80,
+          81,
+          91
+        ],
+        "retrieved_pages": [
+          3,
+          80,
+          81,
+          87,
+          91
+        ],
+        "latency_s": 2.16
+      },
+      {
+        "id": "q15_fusiveis",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          82,
+          83
+        ],
+        "retrieved_pages": [
+          12,
+          82,
+          83,
+          84
+        ],
+        "latency_s": 1.89
+      },
+      {
+        "id": "q16_amortecedor",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          36
+        ],
+        "retrieved_pages": [
+          36,
+          56,
+          71,
+          72,
+          74
+        ],
+        "latency_s": 1.73
+      },
+      {
+        "id": "q17_tomada",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          37,
+          38
+        ],
+        "retrieved_pages": [
+          3,
+          5,
+          37,
+          38,
+          83
+        ],
+        "latency_s": 1.88
+      },
+      {
+        "id": "q18_ccu_yconnect",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          18,
+          27
+        ],
+        "retrieved_pages": [
+          18,
+          19,
+          23,
+          27
+        ],
+        "latency_s": 1.68
+      },
+      {
+        "id": "q19_revisao_garantia",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          112
+        ],
+        "retrieved_pages": [
+          57,
+          112,
+          113,
+          115
+        ],
+        "latency_s": 1.46
+      },
+      {
+        "id": "q20_especificacoes",
+        "expected_refusal": false,
+        "passed": true,
+        "is_refusal": false,
+        "cited_pages": [
+          62,
+          92,
+          99
+        ],
+        "retrieved_pages": [
+          3,
+          57,
+          62,
+          92,
+          99
+        ],
+        "latency_s": 1.94
+      },
+      {
+        "id": "oos01_preco_kit",
+        "expected_refusal": true,
+        "passed": true,
+        "is_refusal": true,
+        "cited_pages": [],
+        "retrieved_pages": [
+          3,
+          5,
+          50,
+          105,
+          107
+        ],
+        "latency_s": 1.03
+      },
+      {
+        "id": "oos02_escapamento_esportivo",
+        "expected_refusal": true,
+        "passed": true,
+        "is_refusal": true,
+        "cited_pages": [
+          97,
+          98
+        ],
+        "retrieved_pages": [
+          3,
+          5,
+          85,
+          97,
+          98
+        ],
+        "latency_s": 1.48
+      },
+      {
+        "id": "oos03_outra_moto",
+        "expected_refusal": true,
+        "passed": true,
+        "is_refusal": true,
+        "cited_pages": [],
+        "retrieved_pages": [
+          67,
+          68,
+          69
+        ],
+        "latency_s": 1.07
+      },
+      {
+        "id": "oos04_ipva_seguro",
+        "expected_refusal": true,
+        "passed": true,
+        "is_refusal": true,
+        "cited_pages": [],
+        "retrieved_pages": [
+          3,
+          5,
+          97,
+          112
+        ],
+        "latency_s": 1.01
+      },
+      {
+        "id": "oos05_remap_ecu",
+        "expected_refusal": true,
+        "passed": true,
+        "is_refusal": true,
+        "cited_pages": [],
+        "retrieved_pages": [
+          3,
+          5,
+          24,
+          95,
+          98
+        ],
+        "latency_s": 1.17
+      }
+    ]
+  }
+}

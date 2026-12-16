@@ -1,0 +1,7 @@
+pymupdf4llm
+chromadb
+rank-bm25
+google-genai
+python-dotenv
+streamlit
+ipykernel

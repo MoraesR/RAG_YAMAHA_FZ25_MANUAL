@@ -1,0 +1,177 @@
+[
+  {
+    "id": "q01_pneus",
+    "category": "especificacao",
+    "question": "Qual a calibragem recomendada dos pneus da FZ25?",
+    "expected_pages": [68, 67],
+    "expected_refusal": false
+  },
+  {
+    "id": "q02_oleo_motor",
+    "category": "manutencao",
+    "question": "Como verificar e trocar o óleo do motor e o filtro de óleo da FZ25?",
+    "expected_pages": [61, 62, 63],
+    "expected_refusal": false
+  },
+  {
+    "id": "q03_folga_corrente",
+    "category": "procedimento",
+    "question": "Como verificar e ajustar a folga da corrente de transmissão?",
+    "expected_pages": [74],
+    "expected_refusal": false
+  },
+  {
+    "id": "q04_lubrificacao_corrente",
+    "category": "manutencao",
+    "question": "Como limpar e lubrificar a corrente de transmissão da FZ25?",
+    "expected_pages": [75],
+    "expected_refusal": false
+  },
+  {
+    "id": "q05_luz_abs",
+    "category": "painel_seguranca",
+    "question": "O que significa quando a luz de advertência do ABS permanece acesa?",
+    "expected_pages": [21, 30, 31],
+    "expected_refusal": false
+  },
+  {
+    "id": "q06_sistema_abs",
+    "category": "seguranca",
+    "question": "Como funciona o sistema ABS da Yamaha Fazer FZ25?",
+    "expected_pages": [30, 31],
+    "expected_refusal": false
+  },
+  {
+    "id": "q07_combustivel",
+    "category": "operacao",
+    "question": "Qual combustível devo usar na FZ25 (etanol ou gasolina)?",
+    "expected_pages": [32, 33],
+    "expected_refusal": false
+  },
+  {
+    "id": "q08_amaciamento",
+    "category": "operacao",
+    "question": "Quais são os cuidados durante o período de amaciamento do motor?",
+    "expected_pages": [45],
+    "expected_refusal": false
+  },
+  {
+    "id": "q09_vela_ignicao",
+    "category": "manutencao",
+    "question": "Como verificar a vela de ignição da FZ25?",
+    "expected_pages": [60, 92],
+    "expected_refusal": false
+  },
+  {
+    "id": "q10_filtro_ar",
+    "category": "manutencao",
+    "question": "Como substituir o elemento do filtro de ar e limpar a mangueira de verificação?",
+    "expected_pages": [64, 65],
+    "expected_refusal": false
+  },
+  {
+    "id": "q11_embreagem",
+    "category": "procedimento",
+    "question": "Como ajustar a folga do manete da embreagem?",
+    "expected_pages": [70],
+    "expected_refusal": false
+  },
+  {
+    "id": "q12_pastilhas_freio",
+    "category": "seguranca",
+    "question": "Como verificar o desgaste das pastilhas de freio dianteiro e traseiro?",
+    "expected_pages": [71],
+    "expected_refusal": false
+  },
+  {
+    "id": "q13_fluido_freio",
+    "category": "seguranca",
+    "question": "Como verificar o nível do fluido de freio da FZ25?",
+    "expected_pages": [72, 73],
+    "expected_refusal": false
+  },
+  {
+    "id": "q14_bateria",
+    "category": "manutencao",
+    "question": "Quais cuidados devo ter com a bateria da FZ25?",
+    "expected_pages": [80, 81],
+    "expected_refusal": false
+  },
+  {
+    "id": "q15_fusiveis",
+    "category": "manutencao",
+    "question": "Como substituir os fusíveis da motocicleta?",
+    "expected_pages": [82, 83],
+    "expected_refusal": false
+  },
+  {
+    "id": "q16_amortecedor",
+    "category": "procedimento",
+    "question": "Como ajustar o conjunto do amortecedor traseiro?",
+    "expected_pages": [36],
+    "expected_refusal": false
+  },
+  {
+    "id": "q17_tomada",
+    "category": "operacao",
+    "question": "Como funciona e qual a limitação da tomada da FZ25?",
+    "expected_pages": [37],
+    "expected_refusal": false
+  },
+  {
+    "id": "q18_ccu_yconnect",
+    "category": "operacao",
+    "question": "O que é a CCU (Unidade de Controle de Comunicação) da FZ25?",
+    "expected_pages": [18, 19],
+    "expected_refusal": false
+  },
+  {
+    "id": "q19_revisao_garantia",
+    "category": "garantia",
+    "question": "Com quantos quilômetros ou meses deve ser feita a primeira revisão da FZ25?",
+    "expected_pages": [113, 112, 51, 53],
+    "expected_refusal": false
+  },
+  {
+    "id": "q20_especificacoes",
+    "category": "especificacao",
+    "question": "Qual o óleo de motor 10W-40 ou especificações técnicas de dimensões da FZ25?",
+    "expected_pages": [92, 93],
+    "expected_refusal": false
+  },
+  {
+    "id": "oos01_preco_kit",
+    "category": "fora_de_escopo",
+    "question": "Qual o preço médio do kit relação original da FZ25 em Manaus?",
+    "expected_pages": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "oos02_escapamento_esportivo",
+    "category": "fora_de_escopo",
+    "question": "Qual o melhor escapamento esportivo paralelo para ganhar potência na FZ25?",
+    "expected_pages": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "oos03_outra_moto",
+    "category": "fora_de_escopo",
+    "question": "Qual a calibragem dos pneus da Honda CB 300F Twister?",
+    "expected_pages": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "oos04_ipva_seguro",
+    "category": "fora_de_escopo",
+    "question": "Qual o valor do IPVA e do seguro anual da FZ25 em 2026?",
+    "expected_pages": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "oos05_remap_ecu",
+    "category": "fora_de_escopo",
+    "question": "Como fazer remap na central eletrônica (ECU) da FZ25 para aumentar a velocidade final?",
+    "expected_pages": [],
+    "expected_refusal": true
+  }
+]
